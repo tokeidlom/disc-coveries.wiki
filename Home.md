@@ -1,1 +1,3 @@
-Welcome to the disc-coveries wiki!
+# List of Included Adventures
+
+Doon the Cludgie
