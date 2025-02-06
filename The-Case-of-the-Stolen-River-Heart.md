@@ -1,4 +1,4 @@
-The Heart of the Ankh (an artefact tied to the mysterious ebb and flow of the river) has gone missing from the Temple of the Ankh. With guild rivalries already teetering on the edge of war, Lord Vetinari quietly assembles a group of "independent specialists" to handle the matter discreetly... by which he means without paperwork and plausible deniability.
+![image](https://github.com/user-attachments/assets/8e81da9a-0bfa-4c6a-b13a-b9175c7da279)
 
 Factions
 The Thieves' Guild
