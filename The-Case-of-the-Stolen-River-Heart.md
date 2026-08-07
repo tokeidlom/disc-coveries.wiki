@@ -8,7 +8,7 @@ The Assassins' Guild
 The Black-and-White-Clad professionals deny involvement in any recent "unfortunate accidents" near the temple, but rumours abound of rogue elements seeking a bit of independent business.
 
 The Alchemists' Guild
-Run by Cheery Littlebottom, their labs are constantly "misfiring," and they’re under suspicion for magical contraband. Exploding experiments are a normal Tuesday.
+Their labs are constantly "misfiring," and they’re under suspicion for magical contraband. Exploding experiments are a normal Tuesday.
 
 The Ankh-Morpork City Watch
 Led by Commander Sam Vimes, the Watch is already stretched thin by guild tensions. Captain Carrot personally meets the group, hoping that their unique talents might offer… unconventional solutions.
